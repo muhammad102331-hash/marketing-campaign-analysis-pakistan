@@ -2,28 +2,7 @@
 
 > This report explains how our ads performed across different platforms, cities, and audiences — in plain words, no technical jargon.
 
----
 
-## Project Folder Structure
-
-```
-Market_Campaign/
-│
-├── README.md                          ← You are here (project summary)
-├── .gitignore                         ← Files to ignore on GitHub
-│
-├── data/
-│   └── marketing_campaign_pk_2000.csv ← Raw dataset (2,000 records)
-│
-├── sql/
-│   └── Market compaing.sql            ← All 20 SQL analysis queries
-│
-└── dashboard/
-    ├── marcom.pbix                    ← Power BI dashboard file
-    └── market_comapign.png            ← Dashboard screenshot preview
-```
-
----
 
 ## Dashboard Preview
 
